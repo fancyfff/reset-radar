@@ -1,12 +1,12 @@
 [
   {
-    "id": "fc_recovery_codex_202612040727",
+    "id": "fc_recovery_codex_202612041614",
     "product_id": "codex",
     "target": {
       "type": "normal_recovery",
       "window_id": "codex_primary"
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "expected_at": "2026-12-05T03:30:00Z",
       "interval": {
@@ -30,15 +30,15 @@
     }
   },
   {
-    "id": "fc_hazard_codex_202612040727",
+    "id": "fc_hazard_codex_202612041614",
     "product_id": "codex",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
-      "probability": 0.0095,
+      "probability": 0.0094,
       "expected_at": null,
       "interval": {
         "p50": null,
@@ -64,13 +64,13 @@
     }
   },
   {
-    "id": "fc_recovery_claude_202612040727",
+    "id": "fc_recovery_claude_202612041614",
     "product_id": "claude",
     "target": {
       "type": "normal_recovery",
       "window_id": "claude_primary"
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "expected_at": "2026-12-05T22:35:00Z",
       "interval": {
@@ -94,13 +94,13 @@
     }
   },
   {
-    "id": "fc_hazard_claude_202612040727",
+    "id": "fc_hazard_claude_202612041614",
     "product_id": "claude",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -128,19 +128,19 @@
     }
   },
   {
-    "id": "fc_recovery_grok_202612040727",
+    "id": "fc_recovery_grok_202612041614",
     "product_id": "grok",
     "target": {
       "type": "normal_recovery",
       "window_id": "grok_primary"
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
-      "expected_at": "2026-12-04T11:00:00Z",
+      "expected_at": "2026-12-06T11:30:00Z",
       "interval": {
-        "p50": "2026-12-04T11:00:00Z",
-        "p80": "2026-12-04T12:07:30Z",
-        "p95": "2026-12-04T13:15:00Z"
+        "p50": "2026-12-06T11:30:00Z",
+        "p80": "2026-12-06T12:37:30Z",
+        "p95": "2026-12-06T13:45:00Z"
       }
     },
     "model": {
@@ -158,13 +158,13 @@
     }
   },
   {
-    "id": "fc_hazard_grok_202612040727",
+    "id": "fc_hazard_grok_202612041614",
     "product_id": "grok",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -192,13 +192,13 @@
     }
   },
   {
-    "id": "fc_recovery_kimi_202612040727",
+    "id": "fc_recovery_kimi_202612041614",
     "product_id": "kimi",
     "target": {
       "type": "normal_recovery",
       "window_id": "kimi_primary"
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "expected_at": "2026-12-05T06:20:00Z",
       "interval": {
@@ -222,13 +222,13 @@
     }
   },
   {
-    "id": "fc_hazard_kimi_202612040727",
+    "id": "fc_hazard_kimi_202612041614",
     "product_id": "kimi",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -256,19 +256,19 @@
     }
   },
   {
-    "id": "fc_recovery_minimax_202612040727",
+    "id": "fc_recovery_minimax_202612041614",
     "product_id": "minimax",
     "target": {
       "type": "normal_recovery",
       "window_id": "minimax_primary"
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
-      "expected_at": "2026-12-04T13:40:00Z",
+      "expected_at": "2026-12-06T13:50:00Z",
       "interval": {
-        "p50": "2026-12-04T13:40:00Z",
-        "p80": "2026-12-04T14:10:00Z",
-        "p95": "2026-12-04T14:40:00Z"
+        "p50": "2026-12-06T13:50:00Z",
+        "p80": "2026-12-06T14:20:00Z",
+        "p95": "2026-12-06T14:50:00Z"
       }
     },
     "model": {
@@ -286,13 +286,13 @@
     }
   },
   {
-    "id": "fc_hazard_minimax_202612040727",
+    "id": "fc_hazard_minimax_202612041614",
     "product_id": "minimax",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -308,9 +308,9 @@
     },
     "evidence": {
       "historical_events": 0,
-      "recent_signals": 0,
-      "independent_sources": 0,
-      "signal_score": 0.0
+      "recent_signals": 1,
+      "independent_sources": 1,
+      "signal_score": 0.238
     },
     "calibration": {
       "status": "experimental"
@@ -320,19 +320,19 @@
     }
   },
   {
-    "id": "fc_recovery_antigravity_202612040727",
+    "id": "fc_recovery_antigravity_202612041614",
     "product_id": "antigravity",
     "target": {
       "type": "normal_recovery",
       "window_id": "antigravity_primary"
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
-      "expected_at": "2026-12-04T07:40:00Z",
+      "expected_at": "2026-12-06T07:35:00Z",
       "interval": {
-        "p50": "2026-12-04T07:40:00Z",
-        "p80": "2026-12-04T08:10:00Z",
-        "p95": "2026-12-04T08:40:00Z"
+        "p50": "2026-12-06T07:35:00Z",
+        "p80": "2026-12-06T08:05:00Z",
+        "p95": "2026-12-06T08:35:00Z"
       }
     },
     "model": {
@@ -350,13 +350,13 @@
     }
   },
   {
-    "id": "fc_hazard_antigravity_202612040727",
+    "id": "fc_hazard_antigravity_202612041614",
     "product_id": "antigravity",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -384,13 +384,13 @@
     }
   },
   {
-    "id": "fc_recovery_qwen_code_202612040727",
+    "id": "fc_recovery_qwen_code_202612041614",
     "product_id": "qwen_code",
     "target": {
       "type": "normal_recovery",
       "window_id": "qwen_code_primary"
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "expected_at": "2026-12-06T07:10:00Z",
       "interval": {
@@ -414,13 +414,13 @@
     }
   },
   {
-    "id": "fc_hazard_qwen_code_202612040727",
+    "id": "fc_hazard_qwen_code_202612041614",
     "product_id": "qwen_code",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-04T07:27:23Z",
+    "generated_at": "2026-12-04T16:14:16Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,

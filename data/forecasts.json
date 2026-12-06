@@ -1,12 +1,12 @@
 [
   {
-    "id": "fc_recovery_codex_202612060251",
+    "id": "fc_recovery_codex_202612061107",
     "product_id": "codex",
     "target": {
       "type": "normal_recovery",
       "window_id": "codex_primary"
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "expected_at": "2026-12-07T03:30:00Z",
       "interval": {
@@ -30,13 +30,13 @@
     }
   },
   {
-    "id": "fc_hazard_codex_202612060251",
+    "id": "fc_hazard_codex_202612061107",
     "product_id": "codex",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "probability": 0.0093,
       "expected_at": null,
@@ -64,13 +64,13 @@
     }
   },
   {
-    "id": "fc_recovery_claude_202612060251",
+    "id": "fc_recovery_claude_202612061107",
     "product_id": "claude",
     "target": {
       "type": "normal_recovery",
       "window_id": "claude_primary"
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "expected_at": "2026-12-07T22:30:00Z",
       "interval": {
@@ -94,13 +94,13 @@
     }
   },
   {
-    "id": "fc_hazard_claude_202612060251",
+    "id": "fc_hazard_claude_202612061107",
     "product_id": "claude",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -128,13 +128,13 @@
     }
   },
   {
-    "id": "fc_recovery_grok_202612060251",
+    "id": "fc_recovery_grok_202612061107",
     "product_id": "grok",
     "target": {
       "type": "normal_recovery",
       "window_id": "grok_primary"
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "expected_at": "2026-12-06T11:30:00Z",
       "interval": {
@@ -158,13 +158,13 @@
     }
   },
   {
-    "id": "fc_hazard_grok_202612060251",
+    "id": "fc_hazard_grok_202612061107",
     "product_id": "grok",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -192,19 +192,19 @@
     }
   },
   {
-    "id": "fc_recovery_kimi_202612060251",
+    "id": "fc_recovery_kimi_202612061107",
     "product_id": "kimi",
     "target": {
       "type": "normal_recovery",
       "window_id": "kimi_primary"
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
-      "expected_at": "2026-12-06T06:10:00Z",
+      "expected_at": "2026-12-07T06:00:00Z",
       "interval": {
-        "p50": "2026-12-06T06:10:00Z",
-        "p80": "2026-12-06T06:40:00Z",
-        "p95": "2026-12-06T07:10:00Z"
+        "p50": "2026-12-07T06:00:00Z",
+        "p80": "2026-12-07T06:30:00Z",
+        "p95": "2026-12-07T07:00:00Z"
       }
     },
     "model": {
@@ -222,13 +222,13 @@
     }
   },
   {
-    "id": "fc_hazard_kimi_202612060251",
+    "id": "fc_hazard_kimi_202612061107",
     "product_id": "kimi",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -246,7 +246,7 @@
       "historical_events": 0,
       "recent_signals": 8,
       "independent_sources": 8,
-      "signal_score": -0.378
+      "signal_score": -0.25
     },
     "calibration": {
       "status": "experimental"
@@ -256,13 +256,13 @@
     }
   },
   {
-    "id": "fc_recovery_minimax_202612060251",
+    "id": "fc_recovery_minimax_202612061107",
     "product_id": "minimax",
     "target": {
       "type": "normal_recovery",
       "window_id": "minimax_primary"
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "expected_at": "2026-12-06T13:50:00Z",
       "interval": {
@@ -286,13 +286,13 @@
     }
   },
   {
-    "id": "fc_hazard_minimax_202612060251",
+    "id": "fc_hazard_minimax_202612061107",
     "product_id": "minimax",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -320,19 +320,19 @@
     }
   },
   {
-    "id": "fc_recovery_antigravity_202612060251",
+    "id": "fc_recovery_antigravity_202612061107",
     "product_id": "antigravity",
     "target": {
       "type": "normal_recovery",
       "window_id": "antigravity_primary"
     },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
-      "expected_at": "2026-12-06T07:35:00Z",
+      "expected_at": "2026-12-08T07:30:00Z",
       "interval": {
-        "p50": "2026-12-06T07:35:00Z",
-        "p80": "2026-12-06T08:05:00Z",
-        "p95": "2026-12-06T08:35:00Z"
+        "p50": "2026-12-08T07:30:00Z",
+        "p80": "2026-12-08T08:00:00Z",
+        "p95": "2026-12-08T08:30:00Z"
       }
     },
     "model": {
@@ -350,77 +350,13 @@
     }
   },
   {
-    "id": "fc_hazard_antigravity_202612060251",
+    "id": "fc_hazard_antigravity_202612061107",
     "product_id": "antigravity",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T02:51:24Z",
-    "prediction": {
-      "probability": 0.0024,
-      "expected_at": null,
-      "interval": {
-        "p50": null,
-        "p80": null,
-        "p95": null
-      }
-    },
-    "model": {
-      "name": "hazard_v1",
-      "version": "1.0"
-    },
-    "evidence": {
-      "historical_events": 0,
-      "recent_signals": 4,
-      "independent_sources": 4,
-      "signal_score": 0.567
-    },
-    "calibration": {
-      "status": "experimental"
-    },
-    "resolution": {
-      "status": "pending"
-    }
-  },
-  {
-    "id": "fc_recovery_qwen_code_202612060251",
-    "product_id": "qwen_code",
-    "target": {
-      "type": "normal_recovery",
-      "window_id": "qwen_code_primary"
-    },
-    "generated_at": "2026-12-06T02:51:24Z",
-    "prediction": {
-      "expected_at": "2026-12-06T07:10:00Z",
-      "interval": {
-        "p50": "2026-12-06T07:10:00Z",
-        "p80": "2026-12-06T07:40:00Z",
-        "p95": "2026-12-06T08:10:00Z"
-      }
-    },
-    "model": {
-      "name": "robust_recovery_v1",
-      "version": "1.0"
-    },
-    "evidence": {
-      "observed_cycles": 2,
-      "median_cycle_hours": 47.83,
-      "mad_hours": 0.21
-    },
-    "confidence": 0.09,
-    "resolution": {
-      "status": "pending"
-    }
-  },
-  {
-    "id": "fc_hazard_qwen_code_202612060251",
-    "product_id": "qwen_code",
-    "target": {
-      "type": "global_reset",
-      "horizon_hours": 24
-    },
-    "generated_at": "2026-12-06T02:51:24Z",
+    "generated_at": "2026-12-06T11:07:25Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -439,6 +375,70 @@
       "recent_signals": 3,
       "independent_sources": 3,
       "signal_score": 0.329
+    },
+    "calibration": {
+      "status": "experimental"
+    },
+    "resolution": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": "fc_recovery_qwen_code_202612061107",
+    "product_id": "qwen_code",
+    "target": {
+      "type": "normal_recovery",
+      "window_id": "qwen_code_primary"
+    },
+    "generated_at": "2026-12-06T11:07:25Z",
+    "prediction": {
+      "expected_at": "2026-12-08T07:00:00Z",
+      "interval": {
+        "p50": "2026-12-08T07:00:00Z",
+        "p80": "2026-12-08T07:30:00Z",
+        "p95": "2026-12-08T08:00:00Z"
+      }
+    },
+    "model": {
+      "name": "robust_recovery_v1",
+      "version": "1.0"
+    },
+    "evidence": {
+      "observed_cycles": 2,
+      "median_cycle_hours": 47.83,
+      "mad_hours": 0.21
+    },
+    "confidence": 0.09,
+    "resolution": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": "fc_hazard_qwen_code_202612061107",
+    "product_id": "qwen_code",
+    "target": {
+      "type": "global_reset",
+      "horizon_hours": 24
+    },
+    "generated_at": "2026-12-06T11:07:25Z",
+    "prediction": {
+      "probability": 0.0024,
+      "expected_at": null,
+      "interval": {
+        "p50": null,
+        "p80": null,
+        "p95": null
+      }
+    },
+    "model": {
+      "name": "hazard_v1",
+      "version": "1.0"
+    },
+    "evidence": {
+      "historical_events": 0,
+      "recent_signals": 2,
+      "independent_sources": 2,
+      "signal_score": 0.347
     },
     "calibration": {
       "status": "experimental"

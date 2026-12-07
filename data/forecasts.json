@@ -1,12 +1,12 @@
 [
   {
-    "id": "fc_recovery_codex_202612061925",
+    "id": "fc_recovery_codex_202612070120",
     "product_id": "codex",
     "target": {
       "type": "normal_recovery",
       "window_id": "codex_primary"
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "expected_at": "2026-12-07T03:30:00Z",
       "interval": {
@@ -30,15 +30,15 @@
     }
   },
   {
-    "id": "fc_hazard_codex_202612061925",
+    "id": "fc_hazard_codex_202612070120",
     "product_id": "codex",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
-      "probability": 0.0093,
+      "probability": 0.0092,
       "expected_at": null,
       "interval": {
         "p50": null,
@@ -64,13 +64,13 @@
     }
   },
   {
-    "id": "fc_recovery_claude_202612061925",
+    "id": "fc_recovery_claude_202612070120",
     "product_id": "claude",
     "target": {
       "type": "normal_recovery",
       "window_id": "claude_primary"
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "expected_at": "2026-12-07T22:30:00Z",
       "interval": {
@@ -94,13 +94,13 @@
     }
   },
   {
-    "id": "fc_hazard_claude_202612061925",
+    "id": "fc_hazard_claude_202612070120",
     "product_id": "claude",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -128,13 +128,13 @@
     }
   },
   {
-    "id": "fc_recovery_grok_202612061925",
+    "id": "fc_recovery_grok_202612070120",
     "product_id": "grok",
     "target": {
       "type": "normal_recovery",
       "window_id": "grok_primary"
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "expected_at": "2026-12-08T12:00:00Z",
       "interval": {
@@ -158,13 +158,13 @@
     }
   },
   {
-    "id": "fc_hazard_grok_202612061925",
+    "id": "fc_hazard_grok_202612070120",
     "product_id": "grok",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -192,13 +192,13 @@
     }
   },
   {
-    "id": "fc_recovery_kimi_202612061925",
+    "id": "fc_recovery_kimi_202612070120",
     "product_id": "kimi",
     "target": {
       "type": "normal_recovery",
       "window_id": "kimi_primary"
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "expected_at": "2026-12-07T06:00:00Z",
       "interval": {
@@ -222,13 +222,13 @@
     }
   },
   {
-    "id": "fc_hazard_kimi_202612061925",
+    "id": "fc_hazard_kimi_202612070120",
     "product_id": "kimi",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -256,13 +256,13 @@
     }
   },
   {
-    "id": "fc_recovery_minimax_202612061925",
+    "id": "fc_recovery_minimax_202612070120",
     "product_id": "minimax",
     "target": {
       "type": "normal_recovery",
       "window_id": "minimax_primary"
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "expected_at": "2026-12-08T14:00:00Z",
       "interval": {
@@ -286,13 +286,13 @@
     }
   },
   {
-    "id": "fc_hazard_minimax_202612061925",
+    "id": "fc_hazard_minimax_202612070120",
     "product_id": "minimax",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -320,13 +320,13 @@
     }
   },
   {
-    "id": "fc_recovery_antigravity_202612061925",
+    "id": "fc_recovery_antigravity_202612070120",
     "product_id": "antigravity",
     "target": {
       "type": "normal_recovery",
       "window_id": "antigravity_primary"
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "expected_at": "2026-12-08T07:30:00Z",
       "interval": {
@@ -350,13 +350,13 @@
     }
   },
   {
-    "id": "fc_hazard_antigravity_202612061925",
+    "id": "fc_hazard_antigravity_202612070120",
     "product_id": "antigravity",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -384,13 +384,13 @@
     }
   },
   {
-    "id": "fc_recovery_qwen_code_202612061925",
+    "id": "fc_recovery_qwen_code_202612070120",
     "product_id": "qwen_code",
     "target": {
       "type": "normal_recovery",
       "window_id": "qwen_code_primary"
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "expected_at": "2026-12-08T07:00:00Z",
       "interval": {
@@ -414,13 +414,13 @@
     }
   },
   {
-    "id": "fc_hazard_qwen_code_202612061925",
+    "id": "fc_hazard_qwen_code_202612070120",
     "product_id": "qwen_code",
     "target": {
       "type": "global_reset",
       "horizon_hours": 24
     },
-    "generated_at": "2026-12-06T19:25:40Z",
+    "generated_at": "2026-12-07T01:20:55Z",
     "prediction": {
       "probability": 0.0024,
       "expected_at": null,
@@ -436,9 +436,9 @@
     },
     "evidence": {
       "historical_events": 0,
-      "recent_signals": 3,
-      "independent_sources": 3,
-      "signal_score": 0.457
+      "recent_signals": 4,
+      "independent_sources": 4,
+      "signal_score": 0.567
     },
     "calibration": {
       "status": "experimental"

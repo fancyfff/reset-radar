@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-25T00:26:27Z",
+  "generated_at": "2026-12-25T06:40:12Z",
   "data_freshness": {
     "status": "fresh",
     "max_age_seconds": 1800,
@@ -341,13 +341,13 @@
       "product_id": "codex",
       "availability": "unknown",
       "overall_state": "unknown",
-      "updated_at": "2026-12-25T00:26:27Z",
+      "updated_at": "2026-12-25T06:40:12Z",
       "windows": [
         {
           "window_id": "codex_primary",
           "state": "available",
-          "reset_at": "2026-12-25T03:30:00Z",
-          "countdown_seconds": 11012,
+          "reset_at": "2026-12-27T03:30:00Z",
+          "countdown_seconds": 161387,
           "usage_percent": null,
           "confidence": 0.04,
           "source": "observed"
@@ -358,13 +358,13 @@
       "product_id": "claude",
       "availability": "unknown",
       "overall_state": "unknown",
-      "updated_at": "2026-12-25T00:26:27Z",
+      "updated_at": "2026-12-25T06:40:12Z",
       "windows": [
         {
           "window_id": "claude_primary",
           "state": "available",
           "reset_at": "2026-12-25T21:45:00Z",
-          "countdown_seconds": 76712,
+          "countdown_seconds": 54287,
           "usage_percent": null,
           "confidence": 0.09,
           "source": "observed"
@@ -375,13 +375,13 @@
       "product_id": "grok",
       "availability": "unknown",
       "overall_state": "unknown",
-      "updated_at": "2026-12-25T00:26:27Z",
+      "updated_at": "2026-12-25T06:40:12Z",
       "windows": [
         {
           "window_id": "grok_primary",
           "state": "available",
           "reset_at": "2026-12-26T16:30:00Z",
-          "countdown_seconds": 144212,
+          "countdown_seconds": 121787,
           "usage_percent": null,
           "confidence": 0.09,
           "source": "estimated"
@@ -392,13 +392,13 @@
       "product_id": "kimi",
       "availability": "unknown",
       "overall_state": "unknown",
-      "updated_at": "2026-12-25T00:26:27Z",
+      "updated_at": "2026-12-25T06:40:12Z",
       "windows": [
         {
           "window_id": "kimi_primary",
           "state": "available",
-          "reset_at": "2026-12-25T03:00:00Z",
-          "countdown_seconds": 9212,
+          "reset_at": "2026-12-26T02:50:00Z",
+          "countdown_seconds": 72587,
           "usage_percent": null,
           "confidence": 0.09,
           "source": "observed"
@@ -409,13 +409,13 @@
       "product_id": "minimax",
       "availability": "unknown",
       "overall_state": "unknown",
-      "updated_at": "2026-12-25T00:26:27Z",
+      "updated_at": "2026-12-25T06:40:12Z",
       "windows": [
         {
           "window_id": "minimax_primary",
           "state": "available",
           "reset_at": "2026-12-26T15:30:00Z",
-          "countdown_seconds": 140612,
+          "countdown_seconds": 118187,
           "usage_percent": null,
           "confidence": 0.09,
           "source": "observed"
@@ -426,13 +426,13 @@
       "product_id": "antigravity",
       "availability": "unknown",
       "overall_state": "unknown",
-      "updated_at": "2026-12-25T00:26:27Z",
+      "updated_at": "2026-12-25T06:40:12Z",
       "windows": [
         {
           "window_id": "antigravity_primary",
           "state": "available",
           "reset_at": "2026-12-26T06:45:00Z",
-          "countdown_seconds": 109112,
+          "countdown_seconds": 86687,
           "usage_percent": null,
           "confidence": 0.09,
           "source": "observed"
@@ -443,13 +443,13 @@
       "product_id": "qwen_code",
       "availability": "unknown",
       "overall_state": "unknown",
-      "updated_at": "2026-12-25T00:26:27Z",
+      "updated_at": "2026-12-25T06:40:12Z",
       "windows": [
         {
           "window_id": "qwen_code_primary",
           "state": "available",
           "reset_at": "2026-12-26T05:30:00Z",
-          "countdown_seconds": 104612,
+          "countdown_seconds": 82187,
           "usage_percent": null,
           "confidence": 0.09,
           "source": "observed"
@@ -962,10 +962,10 @@
   ],
   "signals": [
     {
-      "id": "sig_codex_0_202612250026",
+      "id": "sig_codex_0_202612250640",
       "product_id": "codex",
       "type": "official_announcement",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -973,13 +973,13 @@
         "severity": 0.65
       },
       "text": {
-        "en": "GitHub release(s) in last 24h: 0.181.0-alpha.20, 0.181.0-alpha.19, 0.181.0-alpha.18, 0.181.0-alpha.17, 0.181.0-alpha.16, 0.181.0-alpha.15, 0.181.0-alpha.14",
-        "zh": "近24小时 GitHub 发布：0.181.0-alpha.20, 0.181.0-alpha.19, 0.181.0-alpha.18, 0.181.0-alpha.17, 0.181.0-alpha.16, 0.181.0-alpha.15, 0.181.0-alpha.14"
+        "en": "GitHub release(s) in last 24h: 0.181.0-alpha.22, 0.181.0-alpha.21, 0.181.0-alpha.20, 0.181.0-alpha.19, 0.181.0-alpha.18, 0.181.0-alpha.17, 0.181.0-alpha.16",
+        "zh": "近24小时 GitHub 发布：0.181.0-alpha.22, 0.181.0-alpha.21, 0.181.0-alpha.20, 0.181.0-alpha.19, 0.181.0-alpha.18, 0.181.0-alpha.17, 0.181.0-alpha.16"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20"
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22"
       },
       "evidence": {
         "freshness": 0.95,
@@ -989,10 +989,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_1_202612250026",
+      "id": "sig_codex_1_202612250640",
       "product_id": "codex",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1000,13 +1000,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: Android Remote images appear blank off-network but load on the host Wi-Fi (issue #70626)",
-        "zh": "社区：Android Remote images appear blank off-network but load on the host Wi-Fi（issue #70626）"
+        "en": "Community: [Windows] Recents shows UUID-titled durable threads after conversations are archived or deleted (issue #70680)",
+        "zh": "社区：[Windows] Recents shows UUID-titled durable threads after conversations are archived or deleted（issue #70680）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/openai/codex/issues/70626"
+        "url": "https://github.com/openai/codex/issues/70680"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1016,10 +1016,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_2_202612250026",
+      "id": "sig_codex_2_202612250640",
       "product_id": "codex",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1027,13 +1027,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: Calendar guest invitation blocked after the participant supplied an address (issue #70623)",
-        "zh": "社区：Calendar guest invitation blocked after the participant supplied an address（issue #70623）"
+        "en": "Community: Windows Codex Desktop: MXC CreateProcessW error 668 prevents shell execution (issue #70675)",
+        "zh": "社区：Windows Codex Desktop: MXC CreateProcessW error 668 prevents shell execution（issue #70675）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/openai/codex/issues/70623"
+        "url": "https://github.com/openai/codex/issues/70675"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1043,10 +1043,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_3_202612250026",
+      "id": "sig_codex_3_202612250640",
       "product_id": "codex",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1054,13 +1054,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: VS Code extension: Bring back quick access to weekly usage limits (issue #70616)",
-        "zh": "社区：VS Code extension: Bring back quick access to weekly usage limits（issue #70616）"
+        "en": "Community: macOS Desktop skips 25 middle turns after revert and inactive thread reattachment (issue #70672)",
+        "zh": "社区：macOS Desktop skips 25 middle turns after revert and inactive thread reattachment（issue #70672）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/openai/codex/issues/70616"
+        "url": "https://github.com/openai/codex/issues/70672"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1070,10 +1070,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_4_202612250026",
+      "id": "sig_codex_4_202612250640",
       "product_id": "codex",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1097,10 +1097,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_5_202612250026",
+      "id": "sig_codex_5_202612250640",
       "product_id": "codex",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1124,10 +1124,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_6_202612250026",
+      "id": "sig_codex_6_202612250640",
       "product_id": "codex",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1151,10 +1151,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_7_202612250026",
+      "id": "sig_codex_7_202612250640",
       "product_id": "codex",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1178,10 +1178,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_8_202612250026",
+      "id": "sig_codex_8_202612250640",
       "product_id": "codex",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1205,10 +1205,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_codex_9_202612250026",
+      "id": "sig_codex_9_202612250640",
       "product_id": "codex",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1232,10 +1232,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_0_202612250026",
+      "id": "sig_claude_0_202612250640",
       "product_id": "claude",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1259,37 +1259,10 @@
       "freshness": 0.5
     },
     {
-      "id": "sig_claude_1_202612250026",
-      "product_id": "claude",
-      "type": "official_announcement",
-      "occurred_at": "2026-12-25T00:26:27Z",
-      "direction": "increase",
-      "features": {
-        "reset_related": true,
-        "quota_related": true,
-        "severity": 0.65
-      },
-      "text": {
-        "en": "GitHub release(s) in last 24h: v2.1.358",
-        "zh": "近24小时 GitHub 发布：v2.1.358"
-      },
-      "source": {
-        "type": "community",
-        "provider": "github",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-      },
-      "evidence": {
-        "freshness": 0.95,
-        "independence": 0.7,
-        "strength": 0.8
-      },
-      "freshness": 0.95
-    },
-    {
-      "id": "sig_claude_2_202612250026",
+      "id": "sig_claude_1_202612250640",
       "product_id": "claude",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1297,13 +1270,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: [BUG] Windows: Ctrl+V and Alt+V paste stop working after selecting text (auto-copy) in fullscreen TUI, until restart (issue #120377)",
-        "zh": "社区：[BUG] Windows: Ctrl+V and Alt+V paste stop working after selecting text (auto-copy) in fullscreen TUI, until restart（issue #120377）"
+        "en": "Community: [BUG] Desktop (Windows MSIX): clicking a chat link while Chrome is closed opens Chrome signed out without extensions, and Chrome resets its protected settings on the next start (issue #120426)",
+        "zh": "社区：[BUG] Desktop (Windows MSIX): clicking a chat link while Chrome is closed opens Chrome signed out without extensions, and Chrome resets its protected settings on the next start（issue #120426）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/anthropics/claude-code/issues/120377"
+        "url": "https://github.com/anthropics/claude-code/issues/120426"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1313,10 +1286,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_3_202612250026",
+      "id": "sig_claude_2_202612250640",
       "product_id": "claude",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1324,13 +1297,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: [FEATURE] Environment awareness for Claude (issue #120375)",
-        "zh": "社区：[FEATURE] Environment awareness for Claude（issue #120375）"
+        "en": "Community: [FEATURE] Hooks: a `when` condition, checked before the hook's process is started (issue #120417)",
+        "zh": "社区：[FEATURE] Hooks: a `when` condition, checked before the hook's process is started（issue #120417）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/anthropics/claude-code/issues/120375"
+        "url": "https://github.com/anthropics/claude-code/issues/120417"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1340,10 +1313,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_4_202612250026",
+      "id": "sig_claude_3_202612250640",
       "product_id": "claude",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1351,13 +1324,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: [a11y] claude.ai/code Remote Control in Chrome: NVDA reading cursor jumps back to older replies (issue #120366)",
-        "zh": "社区：[a11y] claude.ai/code Remote Control in Chrome: NVDA reading cursor jumps back to older replies（issue #120366）"
+        "en": "Community: [DOCS] Projects: project instructions limit says 16,000 characters, but the app allows 32,768 (issue #120411)",
+        "zh": "社区：[DOCS] Projects: project instructions limit says 16,000 characters, but the app allows 32,768（issue #120411）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/anthropics/claude-code/issues/120366"
+        "url": "https://github.com/anthropics/claude-code/issues/120411"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1367,10 +1340,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_5_202612250026",
+      "id": "sig_claude_4_202612250640",
       "product_id": "claude",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1394,10 +1367,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_6_202612250026",
+      "id": "sig_claude_5_202612250640",
       "product_id": "claude",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1421,10 +1394,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_7_202612250026",
+      "id": "sig_claude_6_202612250640",
       "product_id": "claude",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1448,10 +1421,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_8_202612250026",
+      "id": "sig_claude_7_202612250640",
       "product_id": "claude",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1475,10 +1448,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_9_202612250026",
+      "id": "sig_claude_8_202612250640",
       "product_id": "claude",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1502,10 +1475,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_claude_10_202612250026",
+      "id": "sig_claude_9_202612250640",
       "product_id": "claude",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1529,10 +1502,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_kimi_0_202612250026",
+      "id": "sig_kimi_0_202612250640",
       "product_id": "kimi",
       "type": "official_announcement",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1556,10 +1529,10 @@
       "freshness": 0.5
     },
     {
-      "id": "sig_kimi_1_202612250026",
+      "id": "sig_kimi_1_202612250640",
       "product_id": "kimi",
       "type": "official_announcement",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1567,8 +1540,8 @@
         "severity": 0.65
       },
       "text": {
-        "en": "GitHub release(s) in last 24h: Kimi Code Desktop 1.9.0-canary.20261224185049-1b73a93, Kimi Code Desktop 1.9.0-canary.20261224082645-23f733c, Kimi Code Desktop 1.9.0-canary.20261224032335-024c2ec, Kimi Code CLI 2.12.0-canary.20261224025742-024c2ec",
-        "zh": "近24小时 GitHub 发布：Kimi Code Desktop 1.9.0-canary.20261224185049-1b73a93, Kimi Code Desktop 1.9.0-canary.20261224082645-23f733c, Kimi Code Desktop 1.9.0-canary.20261224032335-024c2ec, Kimi Code CLI 2.12.0-canary.20261224025742-024c2ec"
+        "en": "GitHub release(s) in last 24h: Kimi Code Desktop 1.9.0-canary.20261224185049-1b73a93, Kimi Code Desktop 1.9.0-canary.20261224082645-23f733c",
+        "zh": "近24小时 GitHub 发布：Kimi Code Desktop 1.9.0-canary.20261224185049-1b73a93, Kimi Code Desktop 1.9.0-canary.20261224082645-23f733c"
       },
       "source": {
         "type": "community",
@@ -1583,10 +1556,91 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_kimi_2_202612250026",
+      "id": "sig_kimi_2_202612250640",
+      "product_id": "kimi",
+      "type": "community_report",
+      "occurred_at": "2026-12-25T06:40:12Z",
+      "direction": "increase",
+      "features": {
+        "reset_related": true,
+        "quota_related": true,
+        "severity": 0.3
+      },
+      "text": {
+        "en": "Community: Hard Suffix Fork (issue #7125)",
+        "zh": "社区：Hard Suffix Fork（issue #7125）"
+      },
+      "source": {
+        "type": "community",
+        "provider": "github",
+        "url": "https://github.com/MoonshotAI/kimi-code/issues/7125"
+      },
+      "evidence": {
+        "freshness": 0.95,
+        "independence": 0.7,
+        "strength": 0.8
+      },
+      "freshness": 0.95
+    },
+    {
+      "id": "sig_kimi_3_202612250640",
+      "product_id": "kimi",
+      "type": "community_report",
+      "occurred_at": "2026-12-25T06:40:12Z",
+      "direction": "increase",
+      "features": {
+        "reset_related": true,
+        "quota_related": true,
+        "severity": 0.3
+      },
+      "text": {
+        "en": "Community: [Bug] K3.2 Flash corrupts Korean Hangul with tools or JSON mode; reproducible UTF-8 0xB4 pattern (issue #7123)",
+        "zh": "社区：[Bug] K3.2 Flash corrupts Korean Hangul with tools or JSON mode; reproducible UTF-8 0xB4 pattern（issue #7123）"
+      },
+      "source": {
+        "type": "community",
+        "provider": "github",
+        "url": "https://github.com/MoonshotAI/kimi-code/issues/7123"
+      },
+      "evidence": {
+        "freshness": 0.95,
+        "independence": 0.7,
+        "strength": 0.8
+      },
+      "freshness": 0.95
+    },
+    {
+      "id": "sig_kimi_4_202612250640",
+      "product_id": "kimi",
+      "type": "community_report",
+      "occurred_at": "2026-12-25T06:40:12Z",
+      "direction": "increase",
+      "features": {
+        "reset_related": true,
+        "quota_related": true,
+        "severity": 0.3
+      },
+      "text": {
+        "en": "Community: Compaction loses wall-clock time: date reminders are date-only and the summarizer cannot check the time (issue #7122)",
+        "zh": "社区：Compaction loses wall-clock time: date reminders are date-only and the summarizer cannot check the time（issue #7122）"
+      },
+      "source": {
+        "type": "community",
+        "provider": "github",
+        "url": "https://github.com/MoonshotAI/kimi-code/issues/7122"
+      },
+      "evidence": {
+        "freshness": 0.95,
+        "independence": 0.7,
+        "strength": 0.8
+      },
+      "freshness": 0.95
+    },
+    {
+      "id": "sig_kimi_5_202612250640",
       "product_id": "kimi",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1610,10 +1664,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_kimi_3_202612250026",
+      "id": "sig_kimi_6_202612250640",
       "product_id": "kimi",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1637,10 +1691,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_kimi_4_202612250026",
+      "id": "sig_kimi_7_202612250640",
       "product_id": "kimi",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1664,10 +1718,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_kimi_5_202612250026",
+      "id": "sig_kimi_8_202612250640",
       "product_id": "kimi",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1691,10 +1745,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_kimi_6_202612250026",
+      "id": "sig_kimi_9_202612250640",
       "product_id": "kimi",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1718,10 +1772,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_kimi_7_202612250026",
+      "id": "sig_kimi_10_202612250640",
       "product_id": "kimi",
       "type": "service_anomaly",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "decrease",
       "features": {
         "reset_related": false,
@@ -1745,37 +1799,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_antigravity_0_202612250026",
-      "product_id": "antigravity",
-      "type": "official_announcement",
-      "occurred_at": "2026-12-25T00:26:27Z",
-      "direction": "increase",
-      "features": {
-        "reset_related": true,
-        "quota_related": true,
-        "severity": 0.65
-      },
-      "text": {
-        "en": "GitHub release(s) in last 24h: 1.6.4",
-        "zh": "近24小时 GitHub 发布：1.6.4"
-      },
-      "source": {
-        "type": "community",
-        "provider": "github",
-        "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4"
-      },
-      "evidence": {
-        "freshness": 0.95,
-        "independence": 0.7,
-        "strength": 0.8
-      },
-      "freshness": 0.95
-    },
-    {
-      "id": "sig_antigravity_1_202612250026",
+      "id": "sig_antigravity_0_202612250640",
       "product_id": "antigravity",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1783,13 +1810,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: [Bug]: [Antigravity App 2.43.1] read_file(DocumentOptions) on PDFs attaches full unsliced binaries byte-for-byte, hitting ESF ~32 MB JSON truncation (HTTP 400) and permanently bricking conversations (issue #2821)",
-        "zh": "社区：[Bug]: [Antigravity App 2.43.1] read_file(DocumentOptions) on PDFs attaches full unsliced binaries byte-for-byte, hitting ESF ~32 MB JSON truncation (HTTP 400) and permanently bricking conversations（issue #2821）"
+        "en": "Community: [Bug] Official gdrive plugin hits global 403 Quota exceeded (12,000 Queries/min) on shared GCP project 1071006060591 (issue #2832)",
+        "zh": "社区：[Bug] Official gdrive plugin hits global 403 Quota exceeded (12,000 Queries/min) on shared GCP project 1071006060591（issue #2832）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/google-antigravity/antigravity-cli/issues/2821"
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/2832"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1799,10 +1826,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_antigravity_2_202612250026",
+      "id": "sig_antigravity_1_202612250640",
       "product_id": "antigravity",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1810,13 +1837,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: [Feature Request]: First-class Single-Model Mode (retire forced Plan/Execute model switching — 9.9x uncached input penalty at <30s gaps across 43k turns) (issue #2819)",
-        "zh": "社区：[Feature Request]: First-class Single-Model Mode (retire forced Plan/Execute model switching — 9.9x uncached input penalty at <30s gaps across 43k turns)（issue #2819）"
+        "en": "Community: [Feature Request]: Expose Live Voice mode through agy acp and a programmatic streaming interface (issue #2828)",
+        "zh": "社区：[Feature Request]: Expose Live Voice mode through agy acp and a programmatic streaming interface（issue #2828）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/google-antigravity/antigravity-cli/issues/2819"
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/2828"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1826,10 +1853,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_antigravity_3_202612250026",
+      "id": "sig_antigravity_2_202612250640",
       "product_id": "antigravity",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1837,13 +1864,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: [Feature Request]: Multi-turn /btw conversations (issue #2818)",
-        "zh": "社区：[Feature Request]: Multi-turn /btw conversations（issue #2818）"
+        "en": "Community: [Bug]: Windows: DECRPM mode 2026 reply tail (`26;2$y`) intermittently leaks into prompt at startup (issue #2826)",
+        "zh": "社区：[Bug]: Windows: DECRPM mode 2026 reply tail (`26;2$y`) intermittently leaks into prompt at startup（issue #2826）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/google-antigravity/antigravity-cli/issues/2818"
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/2826"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1853,10 +1880,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_qwen_code_0_202612250026",
+      "id": "sig_qwen_code_0_202612250640",
       "product_id": "qwen_code",
       "type": "official_announcement",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1864,8 +1891,8 @@
         "severity": 0.65
       },
       "text": {
-        "en": "GitHub release(s) in last 24h: Release v0.31.1, Release v0.31.1-nightly.20261224.45019275, Release v0.31.0-nightly.20261224.20d1005c, SDK TypeScript Release v0.1.61, Qwen Code Desktop v0.31.1",
-        "zh": "近24小时 GitHub 发布：Release v0.31.1, Release v0.31.1-nightly.20261224.45019275, Release v0.31.0-nightly.20261224.20d1005c, SDK TypeScript Release v0.1.61, Qwen Code Desktop v0.31.1"
+        "en": "GitHub release(s) in last 24h: Release v0.31.1, Release v0.31.1-nightly.20261224.45019275, SDK TypeScript Release v0.1.61, Qwen Code Desktop v0.31.1",
+        "zh": "近24小时 GitHub 发布：Release v0.31.1, Release v0.31.1-nightly.20261224.45019275, SDK TypeScript Release v0.1.61, Qwen Code Desktop v0.31.1"
       },
       "source": {
         "type": "community",
@@ -1880,10 +1907,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_qwen_code_1_202612250026",
+      "id": "sig_qwen_code_1_202612250640",
       "product_id": "qwen_code",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1891,13 +1918,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: A workflow agent accepts a cut-off structured_output as its result (issue #22336)",
-        "zh": "社区：A workflow agent accepts a cut-off structured_output as its result（issue #22336）"
+        "en": "Community: /stats activity heatmap drops today after a midnight DST transition (issue #22401)",
+        "zh": "社区：/stats activity heatmap drops today after a midnight DST transition（issue #22401）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/QwenLM/qwen-code/issues/22336"
+        "url": "https://github.com/QwenLM/qwen-code/issues/22401"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1907,10 +1934,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_qwen_code_2_202612250026",
+      "id": "sig_qwen_code_2_202612250640",
       "product_id": "qwen_code",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1918,13 +1945,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: A one-shot run retries a cut-off write_file call without end (issue #22335)",
-        "zh": "社区：A one-shot run retries a cut-off write_file call without end（issue #22335）"
+        "en": "Community: deflake: packages/web-shell/client/e2e/web-shell.boot-retry.mobile.spec.ts › a completed boot keeps the reload budget for later navigations @smoke (issue #22397)",
+        "zh": "社区：deflake: packages/web-shell/client/e2e/web-shell.boot-retry.mobile.spec.ts › a completed boot keeps the reload budget for later navigations @smoke（issue #22397）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/QwenLM/qwen-code/issues/22335"
+        "url": "https://github.com/QwenLM/qwen-code/issues/22397"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1934,10 +1961,10 @@
       "freshness": 0.95
     },
     {
-      "id": "sig_qwen_code_3_202612250026",
+      "id": "sig_qwen_code_3_202612250640",
       "product_id": "qwen_code",
       "type": "community_report",
-      "occurred_at": "2026-12-25T00:26:27Z",
+      "occurred_at": "2026-12-25T06:40:12Z",
       "direction": "increase",
       "features": {
         "reset_related": true,
@@ -1945,13 +1972,13 @@
         "severity": 0.3
       },
       "text": {
-        "en": "Community: Main CI failed: Qwen Code CI — src/child/methods.test.ts > defines exactly the names on the wire (issue #22320)",
-        "zh": "社区：Main CI failed: Qwen Code CI — src/child/methods.test.ts > defines exactly the names on the wire（issue #22320）"
+        "en": "Community: Swarm (Phase 1): core /swarm runtime, shared message board, wake engine, and read-only snapshot API (issue #22378)",
+        "zh": "社区：Swarm (Phase 1): core /swarm runtime, shared message board, wake engine, and read-only snapshot API（issue #22378）"
       },
       "source": {
         "type": "community",
         "provider": "github",
-        "url": "https://github.com/QwenLM/qwen-code/issues/22320"
+        "url": "https://github.com/QwenLM/qwen-code/issues/22378"
       },
       "evidence": {
         "freshness": 0.95,
@@ -1963,19 +1990,19 @@
   ],
   "forecasts": [
     {
-      "id": "fc_recovery_codex_202612250026",
+      "id": "fc_recovery_codex_202612250640",
       "product_id": "codex",
       "target": {
         "type": "normal_recovery",
         "window_id": "codex_primary"
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
-        "expected_at": "2026-12-25T03:30:00Z",
+        "expected_at": "2026-12-27T03:30:00Z",
         "interval": {
-          "p50": "2026-12-25T03:30:00Z",
-          "p80": "2026-12-25T04:00:00Z",
-          "p95": "2026-12-25T04:30:00Z"
+          "p50": "2026-12-27T03:30:00Z",
+          "p80": "2026-12-27T04:00:00Z",
+          "p95": "2026-12-27T04:30:00Z"
         }
       },
       "model": {
@@ -1993,13 +2020,13 @@
       }
     },
     {
-      "id": "fc_hazard_codex_202612250026",
+      "id": "fc_hazard_codex_202612250640",
       "product_id": "codex",
       "target": {
         "type": "global_reset",
         "horizon_hours": 24
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "probability": 0.008,
         "expected_at": null,
@@ -2027,13 +2054,13 @@
       }
     },
     {
-      "id": "fc_recovery_claude_202612250026",
+      "id": "fc_recovery_claude_202612250640",
       "product_id": "claude",
       "target": {
         "type": "normal_recovery",
         "window_id": "claude_primary"
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "expected_at": "2026-12-25T21:45:00Z",
         "interval": {
@@ -2057,13 +2084,13 @@
       }
     },
     {
-      "id": "fc_hazard_claude_202612250026",
+      "id": "fc_hazard_claude_202612250640",
       "product_id": "claude",
       "target": {
         "type": "global_reset",
         "horizon_hours": 24
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "probability": 0.0024,
         "expected_at": null,
@@ -2079,9 +2106,9 @@
       },
       "evidence": {
         "historical_events": 0,
-        "recent_signals": 11,
-        "independent_sources": 11,
-        "signal_score": 0.031
+        "recent_signals": 10,
+        "independent_sources": 10,
+        "signal_score": -0.207
       },
       "calibration": {
         "status": "experimental"
@@ -2091,13 +2118,13 @@
       }
     },
     {
-      "id": "fc_recovery_grok_202612250026",
+      "id": "fc_recovery_grok_202612250640",
       "product_id": "grok",
       "target": {
         "type": "normal_recovery",
         "window_id": "grok_primary"
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "expected_at": "2026-12-26T16:30:00Z",
         "interval": {
@@ -2121,13 +2148,13 @@
       }
     },
     {
-      "id": "fc_hazard_grok_202612250026",
+      "id": "fc_hazard_grok_202612250640",
       "product_id": "grok",
       "target": {
         "type": "global_reset",
         "horizon_hours": 24
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "probability": 0.0024,
         "expected_at": null,
@@ -2155,19 +2182,19 @@
       }
     },
     {
-      "id": "fc_recovery_kimi_202612250026",
+      "id": "fc_recovery_kimi_202612250640",
       "product_id": "kimi",
       "target": {
         "type": "normal_recovery",
         "window_id": "kimi_primary"
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
-        "expected_at": "2026-12-25T03:00:00Z",
+        "expected_at": "2026-12-26T02:50:00Z",
         "interval": {
-          "p50": "2026-12-25T03:00:00Z",
-          "p80": "2026-12-25T03:30:00Z",
-          "p95": "2026-12-25T04:00:00Z"
+          "p50": "2026-12-26T02:50:00Z",
+          "p80": "2026-12-26T03:20:00Z",
+          "p95": "2026-12-26T03:50:00Z"
         }
       },
       "model": {
@@ -2185,13 +2212,13 @@
       }
     },
     {
-      "id": "fc_hazard_kimi_202612250026",
+      "id": "fc_hazard_kimi_202612250640",
       "product_id": "kimi",
       "target": {
         "type": "global_reset",
         "horizon_hours": 24
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "probability": 0.0024,
         "expected_at": null,
@@ -2207,9 +2234,9 @@
       },
       "evidence": {
         "historical_events": 0,
-        "recent_signals": 8,
-        "independent_sources": 8,
-        "signal_score": -0.25
+        "recent_signals": 11,
+        "independent_sources": 11,
+        "signal_score": 0.079
       },
       "calibration": {
         "status": "experimental"
@@ -2219,13 +2246,13 @@
       }
     },
     {
-      "id": "fc_recovery_minimax_202612250026",
+      "id": "fc_recovery_minimax_202612250640",
       "product_id": "minimax",
       "target": {
         "type": "normal_recovery",
         "window_id": "minimax_primary"
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "expected_at": "2026-12-26T15:30:00Z",
         "interval": {
@@ -2249,13 +2276,13 @@
       }
     },
     {
-      "id": "fc_hazard_minimax_202612250026",
+      "id": "fc_hazard_minimax_202612250640",
       "product_id": "minimax",
       "target": {
         "type": "global_reset",
         "horizon_hours": 24
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "probability": 0.0024,
         "expected_at": null,
@@ -2283,13 +2310,13 @@
       }
     },
     {
-      "id": "fc_recovery_antigravity_202612250026",
+      "id": "fc_recovery_antigravity_202612250640",
       "product_id": "antigravity",
       "target": {
         "type": "normal_recovery",
         "window_id": "antigravity_primary"
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "expected_at": "2026-12-26T06:45:00Z",
         "interval": {
@@ -2313,13 +2340,13 @@
       }
     },
     {
-      "id": "fc_hazard_antigravity_202612250026",
+      "id": "fc_hazard_antigravity_202612250640",
       "product_id": "antigravity",
       "target": {
         "type": "global_reset",
         "horizon_hours": 24
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "probability": 0.0024,
         "expected_at": null,
@@ -2335,9 +2362,9 @@
       },
       "evidence": {
         "historical_events": 0,
-        "recent_signals": 4,
-        "independent_sources": 4,
-        "signal_score": 0.567
+        "recent_signals": 3,
+        "independent_sources": 3,
+        "signal_score": 0.329
       },
       "calibration": {
         "status": "experimental"
@@ -2347,13 +2374,13 @@
       }
     },
     {
-      "id": "fc_recovery_qwen_code_202612250026",
+      "id": "fc_recovery_qwen_code_202612250640",
       "product_id": "qwen_code",
       "target": {
         "type": "normal_recovery",
         "window_id": "qwen_code_primary"
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "expected_at": "2026-12-26T05:30:00Z",
         "interval": {
@@ -2377,13 +2404,13 @@
       }
     },
     {
-      "id": "fc_hazard_qwen_code_202612250026",
+      "id": "fc_hazard_qwen_code_202612250640",
       "product_id": "qwen_code",
       "target": {
         "type": "global_reset",
         "horizon_hours": 24
       },
-      "generated_at": "2026-12-25T00:26:27Z",
+      "generated_at": "2026-12-25T06:40:12Z",
       "prediction": {
         "probability": 0.0024,
         "expected_at": null,
